@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Invito di matrimonio di Fozla & Yassin - Nikkah Ceremony">
+    <title>Fozla & Yassin | Invito di Matrimonio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================= HERO ================= -->
+    <header class="hero">
+        <img class="hero-bride" src="sposa-1000.png" alt="" aria-hidden="true">
+        <div class="hero-inner">
+            <div class="hero-ornament" aria-hidden="true">
+                <span class="hero-line hero-line-left"></span>
+                <img class="hero-ring" src="anello.png" alt="Anelli di matrimonio">
+                <span class="hero-line hero-line-right"></span>
+            </div>
+            <p class="bismillah">بسم الله الرحمن الرحيم</p>
+            <p class="hero-subtitle">Together with their families</p>
+
+            <div class="names">
+                <h1 class="name name-fozla">Fozla</h1>
+                <span class="ampersand">&amp;</span>
+                <h1 class="name name-yassin">Yassin</h1>
+            </div>
+
+            <p class="hero-text">Request the honour of your presence<br>at their <em>Nikkah Ceremony</em></p>
+        </div>
+
+        <a href="#rsvp" class="btn btn-primary hero-cta">Confirm Your Presence</a>
+    </header>
+
+    <!-- ================= DETTAGLI EVENTO ================= -->
+    <section class="section section-event" id="dettagli">
+        <div class="section-inner">
+            <p class="section-eyebrow">Save the date</p>
+
+            <div class="event-card">
+                <p class="event-date">Venerdì 4 Settembre 2026</p>
+                <p class="event-date-en">Friday, September 4, 2026</p>
+                <div class="divider divider-gold"></div>
+                <p class="event-time">12:00</p>
+                <div class="divider divider-gold"></div>
+                <p class="event-place">VerdeOlivo</p>
+                <p class="event-address">Via San Giovanni di Dio, 92 - 37030 Mezzane di Sotto (VR)</p>
+                <p class="event-inshallah">Insha'Allah</p>
+
+                <a class="btn btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=Via+San+Giovanni+di+Dio+92,+37030+Mezzane+di+Sotto+VR&travelmode=driving" target="_blank" rel="noopener">
+                    Open in Google Maps
+                </a>
+
+                <p class="event-rsvp-note">Please confirm your presence within 5 days of receiving this invitation</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= INFO UTILI ================= -->
+    <section class="section section-info" id="info">
+        <div class="section-inner">
+            <p class="section-eyebrow">Informazioni</p>
+            <h2 class="section-title">Tutto ciò che c'è da sapere</h2>
+
+            <div class="info-grid">
+                <div class="info-card">
+                    <span class="info-icon">🅿️</span>
+                    <h3>Parcheggio</h3>
+                    <p>Parcheggio disponibile in struttura.</p>
+                </div>
+
+                <div class="info-card">
+                    <span class="info-icon">👔</span>
+                    <h3>Dress code</h3>
+                    <p>Eleganti a vostro piacimento e comfort.</p>
+                </div>
+
+                <div class="info-card">
+                    <span class="info-icon">🍽️</span>
+                    <h3>Menù pranzo</h3>
+                    <p>Cibo tradizionale marocchino e bengalese, accompagnato da deliziosi stuzzichini e pre-buffet.</p>
+                </div>
+
+                <div class="info-card">
+                    <span class="info-icon">🎁</span>
+                    <h3>Regali</h3>
+                    <p>La vostra presenza sarà il regalo più bello.</p>
+                </div>
+
+                <div class="info-card">
+                    <span class="info-icon">📸</span>
+                    <h3>Foto e video</h3>
+                    <p>In seguito vi forniremo ulteriori informazioni sull'uso del cellulare, se ammesso.</p>
+                </div>
+            </div>
+
+            <p class="section-closing">In sha' Allah ci vediamo presto al nostro Nikkah!</p>
+        </div>
+    </section>
+
+    <!-- ================= RSVP ================= -->
+    <section class="section section-rsvp" id="rsvp">
+        <div class="section-inner">
+            <p class="section-eyebrow">RSVP</p>
+            <h2 class="section-title">Conferma la tua partecipazione</h2>
+
+            <form id="rsvp-form" class="rsvp-form" novalidate data-google-form-id="1FAIpQLSdvz-5E7fAfcGXs905bJKF677vt86hYMuwoH9-NPrOaH5FNyQ">
+                <div class="form-group">
+                    <label for="nome">Nome e Cognome</label>
+                    <input type="text" id="nome" name="nome" placeholder="Es. Marco Rossi" data-entry="entry.911507163" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="note">Note o allergie alimentari</label>
+                    <textarea id="note" name="note" rows="4" placeholder="Es. allergia alle arachidi, bambini, ecc." data-entry="entry.499730226"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">Conferma Partecipazione</button>
+                <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <p class="footer-verse" dir="rtl">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</p>
+        <p class="footer-verse-en">"And among His signs is that He created for you from among yourselves spouses that you may find tranquility in them; and He placed between you love and mercy."</p>
+        <p class="footer-verse-ref">(Quran 30:21)</p>
+        <div class="divider divider-gold"></div>
+        <p>Fozla &amp; Yassin — 4 Settembre 2026</p>
+        <p class="footer-note">Vi aspettiamo con gioia</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
